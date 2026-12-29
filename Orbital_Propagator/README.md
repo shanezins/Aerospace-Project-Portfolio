@@ -35,6 +35,17 @@ function with the adaptive RK45 method.
 | Absolute tolerance | 1e-9 |
 
 ## Results
+### Orbital Trajectory
+
+![Orbital Trajectory](Figures/Orbit_Graph.png)
+
+### Altitude vs. Time
+
+![Altitude vs. Time](Figures/Height%20vs.%20Time.png)
+
+### Orbital Speed vs. Time
+
+![Orbital Speed vs. Time](Figures/Speed%20vs.%20Time.png)
 
 The simulation generates:
 
